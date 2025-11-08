@@ -1,0 +1,72 @@
+*margin{
+    margin: 0;
+    padding: 0;
+}
+
+table{
+    width: 100%;
+    height: 100vh;
+}
+
+#linha1 {height: 86px;}
+#linha2 {height: 87px;}
+#linha3 {height: 45px;}
+#linha4 {height: 74px;}
+#linha5 {height: 26px;}
+#linha6 {height: 117px;}
+
+.logo{
+    text-align: center;
+}
+.image{
+    padding: 3%;
+    width: 150px; 
+    height: 209px;
+}
+.azulmarinho{
+    background-color: rgb(75 122 177);
+    width: 417px;
+    text-align: center;
+    font-weight:bold ;
+    font-size: 50px;
+}
+.roxo{
+    background-color:rgb(133 43 130);
+    width: 100px; 
+}
+.azulciano{
+    background-color: rgb(97 170 202);
+    width: 138px; 
+}
+.laranja{
+    background-color: rgb(244 161 35);
+    width: 166px; 
+}
+.vermelho{
+    background-color: rgb(226 38 33);
+    width: 77px; 
+}
+.cinzapequeno{
+    background-color: rgb(216 216 216);
+    width:5%; 
+}
+.verdeescuro{
+    background-color: rgb(93 181 61);
+    width: 125px; 
+}
+.cinzamaior{
+    background-color: rgb(216 216 216);
+    width: 138px; 
+}
+.azulescuro{
+    background-color: rgb(51 71 149);
+    width: 145px; 
+}
+.verdeclaro{
+    background-color: rgb(93 181 61);
+    width: 268px; 
+}
+.amarelo{
+    background-color: rgb(242 231 68);
+    width: 675px; 
+}
